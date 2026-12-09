@@ -1,0 +1,18 @@
+{
+  "name": "flow-image",
+  "owner": { "name": "flow-image maintainers" },
+  "metadata": {
+    "description": "Generate gambar Nano Banana lewat Google Flow dari Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "flow-image",
+      "source": "./plugins/flow-image",
+      "description": "Generate gambar/ilustrasi/aset (satuan atau bulk) dengan Nano Banana lewat Google Flow, otomatis via Playwright + Chrome lokal.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["image", "nano-banana", "google-flow", "playwright", "bulk"]
+    }
+  ]
+}
