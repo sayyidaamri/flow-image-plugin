@@ -89,3 +89,7 @@ node scripts/flow.mjs projects
 - Google Flow bisa mengubah UI kapan saja. Bila skrip tiba-tiba gagal menemukan elemen, jalankan dengan `--headed`, cek file `_diag_*`, lalu sesuaikan selector di `scripts/flow.mjs` atau `scripts/bulk.mjs`.
 - Hanya satu sesi Flow yang bisa berjalan sekaligus (profil Chrome terkunci).
 - Proyek ini tidak berafiliasi dengan Google. Patuhi ketentuan layanan Google Flow saat memakainya.
+
+## Lisensi
+
+[MIT](LICENSE)
