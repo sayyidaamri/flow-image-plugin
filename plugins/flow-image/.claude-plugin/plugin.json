@@ -2,6 +2,7 @@
   "name": "flow-image",
   "version": "1.0.0",
   "description": "Generate gambar/ilustrasi/aset (satuan atau bulk) dengan Nano Banana lewat Google Flow, otomatis via Playwright + Chrome lokal.",
+  "author": { "name": "Amri Sayyida" },
   "license": "MIT",
   "keywords": ["image", "nano-banana", "google-flow", "playwright", "bulk"]
 }

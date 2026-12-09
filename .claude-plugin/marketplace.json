@@ -1,6 +1,6 @@
 {
   "name": "flow-image",
-  "owner": { "name": "flow-image maintainers" },
+  "owner": { "name": "Amri Sayyida" },
   "metadata": {
     "description": "Generate gambar Nano Banana lewat Google Flow dari Claude Code",
     "version": "1.0.0"
